@@ -1,18 +1,26 @@
-import './App.css'
-import Navbar from './components/Navbar.jsx'
-import Sidebar from './components/Sidebar.jsx'
-import Dashboard from './pages/Dashboard.jsx'
+import { Routes, Route } from "react-router-dom";
+
+import MainLayout from "./layouts/MainLayout";
+
+import Dashboard from "./pages/Dashboard";
+import Students from "./pages/Students";
+import Buildings from "./pages/Buildings";
 
 function App() {
   return (
-    <div className="app-shell">
-      <Sidebar />
-      <main className="app-main">
-        <Navbar />
-        <Dashboard />
-      </main>
-    </div>
-  )
+    <Routes>
+
+      <Route path="/" element={<MainLayout />}>
+
+        <Route index element={<Dashboard />} />
+        <Route path="dashboard" element={<Dashboard />} />
+        <Route path="students" element={<Students />} />
+        <Route path="buildings" element={<Buildings />} />
+
+      </Route>
+
+    </Routes>
+  );
 }
 
-export default App
+export default App;

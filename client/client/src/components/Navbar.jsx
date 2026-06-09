@@ -1,17 +1,15 @@
 export default function Navbar() {
- return (
-  <div className="bg-white shadow p-4 flex justify-between">
+  return (
+    <div className="bg-white shadow px-6 py-4 flex justify-between items-center">
 
-   <h2 className="font-bold text-xl">
-      Dashboard
-   </h2>
+      <h1 className="font-bold text-xl">
+        MetaCampus Dashboard
+      </h1>
 
-   <button
-    className="bg-cyan-500 px-4 py-2 text-white rounded"
-   >
-      Admin
-   </button>
+      <button className="bg-cyan-500 text-white px-4 py-2 rounded">
+        Admin
+      </button>
 
-  </div>
- );
+    </div>
+  );
 }
